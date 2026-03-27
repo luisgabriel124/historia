@@ -1,0 +1,11 @@
+table{
+    text-align: center;
+    border:6px groove;
+    border-collapse: collapse;
+}
+h1{
+    color:#98EBDD;/*color azul*/
+    font-size:2em;/*tamaño doble*/
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
